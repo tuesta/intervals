@@ -1,0 +1,109 @@
+cabal-version:       >=1.10
+
+name:                intervals
+version:             0.1.0.0
+-- synopsis:
+-- description:
+-- bug-reports:
+license:             BSD3
+license-file:        LICENSE
+author:              tuesta
+maintainer:          tuesta@pm.me
+-- copyright:
+-- category:
+build-type:          Simple
+extra-source-files:  CHANGELOG.md
+
+executable intervals-stats
+  main-is:             intervals-stats.hs
+  ghc-options:         -Wall -threaded -O2
+  other-modules:       Data.Sequence
+                     , Stats
+  hs-source-dirs:      src
+  build-depends:       base
+                     , binary
+                     , bytestring
+                     , time
+  default-extensions:
+  --  Syntax
+      BangPatterns
+    , ImportQualifiedPost
+    , LambdaCase
+    , MultiWayIf
+    , NamedFieldPuns
+    , TupleSections
+  --  Literals
+    , NumericUnderscores
+  --  Types
+    , DataKinds
+    , GADTs
+    , PolyKinds
+    , RankNTypes
+    , StandaloneKindSignatures
+    , ScopedTypeVariables
+    , TypeApplications
+    , TypeFamilies
+    , TypeOperators
+  --  Class and instances declarations
+    , FlexibleContexts
+    , FlexibleInstances
+    , MultiParamTypeClasses
+    , InstanceSigs
+  --  Deriving mechanism
+    , DeriveFoldable
+    , DeriveFunctor
+    , DeriveGeneric
+    , DeriveTraversable
+    , DerivingStrategies
+
+  default-language:    Haskell2010
+
+executable intervals
+  main-is:             intervals-main.hs
+  ghc-options:         -threaded -O2
+  other-modules:       Configuration
+                     , Draw
+                     , Data.Sequence
+                     , Intervals
+                     , Stats
+
+  -- other-extensions:
+  hs-source-dirs:      src
+  build-depends:       base
+                     , binary
+                     , bytestring
+                     , parsec
+                     , time
+                     , X11
+  default-extensions:
+  --  Syntax
+      BangPatterns
+    , ImportQualifiedPost
+    , LambdaCase
+    , MultiWayIf
+    , NamedFieldPuns
+    , TupleSections
+  --  Literals
+    , NumericUnderscores
+  --  Types
+    , DataKinds
+    , GADTs
+    , PolyKinds
+    , RankNTypes
+    , StandaloneKindSignatures
+    , ScopedTypeVariables
+    , TypeApplications
+    , TypeFamilies
+    , TypeOperators
+  --  Class and instances declarations
+    , FlexibleContexts
+    , FlexibleInstances
+    , MultiParamTypeClasses
+    , InstanceSigs
+  --  Deriving mechanism
+    , DeriveFoldable
+    , DeriveFunctor
+    , DeriveGeneric
+    , DeriveTraversable
+    , DerivingStrategies
+  default-language:    Haskell2010

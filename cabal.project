@@ -1,0 +1,4 @@
+packages: ./intervals.cabal
+
+-- same as nix
+with-compiler: ghc-9.6.3
